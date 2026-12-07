@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #courses {
+            min-width: 220px;
+            padding: 10px 12px;
+            border: 1px solid #999;
+            border-radius: 6px;
+            background-color: #fff;
+            font: inherit;
+        }
+
+        #courses:focus {
+            outline: 2px solid #2563eb;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <label for="male">Gender</label>
+    <input type="radio" name="gender" id="male" value="male">
+    <label for="female">Female</label>
+    <input type="radio" name="gender" id="female" value="female">
+
+
+    <h1>Select your courses</h1>
+    <label for="courses">Choose a course:</label>
+    <select name="courses" id="courses">
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+        <option value="python">Python</option>
+    </select>
+
+    <script>
+        const male = document.getElementById('male');
+        const female = document.getElementById('female');
+
+        male.addEventListener('change', function(){
+            if(male.checked){
+                console.log('Male is checked');
+            }
+        });
+
+        female.addEventListener('change', function(){
+            if(female.checked){
+                console.log('Female is checked');
+            }
+        });
+
+        
+        const courses = document.getElementById('courses');
+           courses.addEventListener('change', function (){
+                let selectedCourses = courses.value
+                console.log('Selected courses:', selectedCourses);
+            });
+       
+
+   
+    </script>
+</body>
+</html>
