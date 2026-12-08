@@ -1,5 +1,6 @@
 import { useState} from 'react'
 import Products from './Products'
+// import MyProducts from './MyProducts'
 const Home = () => {
     const [product, setProduct] = useState([
   {
@@ -96,6 +97,7 @@ const Home = () => {
   return (
     <>
     <Products products = {product} title = "Our Products" />
+    {/* <MyProducts products = {product} title = "Our Products" /> */}
     </>
   )
 }
