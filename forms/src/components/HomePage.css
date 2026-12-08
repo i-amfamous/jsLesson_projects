@@ -1,19 +1,44 @@
-form{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    width: 300px;
-
+.home {
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 24px;
+  box-sizing: border-box;
+  text-align: left;
 }
 
-label{
-    font-size: 20px;
-    font-weight: bold;
+.blog-preview {
+  padding: 20px 24px;
+  border-bottom: 1px solid #e5e7eb;
+  transition:
+    background-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
 }
 
-input{
-    padding: 10px;
-    font-size: 16px;
-    border-radius: 5px;
-    border: 1px solid #ccc;
+.blog-preview:hover {
+  background: #f8fafc;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  transform: translateY(-2px);
+}
+
+.blog-preview h2 {
+  margin: 0 0 8px;
+  color: #2563eb;
+  font-size: 1.35rem;
+}
+
+.blog-preview p {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  .home {
+    padding: 24px 16px;
+  }
+
+  .blog-preview {
+    padding: 16px 12px;
+  }
 }

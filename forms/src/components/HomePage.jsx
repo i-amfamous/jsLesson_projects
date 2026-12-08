@@ -1,40 +1,18 @@
-import "./HomePage.css"
 import { useState } from 'react'
+import './HomePage.css'
+import BlogList from './BlogList';
 
 const HomePage = () => {
-
-    const [name, setName] = useState('Amos Nganbe')
-    const [age, setAge] = useState(20)
-  
-
-  const changeName = () => {
-    setName('King Famous')
-    setAge(25)
-  }
+  const [blogs] = useState([
+    { title: 'My new website', body: 'lorem ipsum...', author: 'mario', id: 1 },
+    { title: 'Welcome party!', body: 'lorem ipsum...', author: 'yoshi', id: 2 },
+    { title: 'Web dev top tips', body: 'lorem ipsum...', author: 'mario', id: 3 },
+  ]);
 
   return (
-    <>
-    {/* <form action="POST">
-      <label htmlFor="name">Name</label>
-      <input type="text" name="name" id="name" />
-      <label htmlFor="email">Email</label>
-      <input type="email" name="email" id="email" />
-      <label htmlFor="password">Password</label>
-      <input type="password" name="password" id="password" />
-      <button type="submit">Submit</button>
-    </form>
-
-    <div className="showDataCollected">
-      <h1>Greetings</h1>
-      <h2 className="feedBack">Hello, John!</h2>
-    </div> */}
-
-    <div>
-      <h1>{ name }</h1>
-      <p>{name} is {age} years old.</p>
-      <button onClick={changeName}>Change Name</button>
-    </div>
-    </>
+   <div className="home">
+   <BlogList blogs={blogs}  title = "Latest Blogs"/>
+   </div>
   )
 }
 
